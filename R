@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Honda S200R Type R — FAN CONCEPT</title>
+  <meta name="description" content="Fan concept: Honda S200R Type R — a roadster Type R built from the legendary S2000 chassis. High-rev VTEC, 6-speed manual, carbon fiber race seats. NOT an official Honda page.">
+  <!-- Open Graph (for Instagram preview/mock) -->
+  <meta property="og:title" content="Honda S200R Type R — Fan Concept">
+  <meta property="og:description" content="A fan-made concept page showcasing a roadster Type R based on the S2000 — carbon seats, 6-speed manual, 320 HP (concept). NOT AN OFFICIAL HONDA SITE.">
+  <meta property="og:image" content="/mnt/data/1E7A6345.jpg">
+  <style>
+    :root{--accent:#d92b2b;--bg:#0b0b0b;--muted:#bfc6cb;--card:#0f1314;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#050506,#0b0b0b);color:#fff}
+    header{padding:28px 36px;display:flex;align-items:center;gap:18px}
+    .logo{font-weight:700;color:#fff;border:2px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:6px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:28px;max-width:1200px;margin:0 auto}
+    .hero .left{border-radius:12px;overflow:hidden;background:#000}
+    .hero img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero .right{display:flex;flex-direction:column;gap:14px}
+    h1{margin:0;font-size:28px}
+    .subtitle{color:var(--muted);font-size:14px}
+    .specs{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:16px;border-radius:10px}
+    .specs dl{display:grid;grid-template-columns:110px 1fr;row-gap:8px;column-gap:12px}
+    .price{font-size:22px;color:var(--accent);font-weight:700}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:8px;border:0;cursor:pointer}
+    .btn.primary{background:var(--accent);color:#fff}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#fff}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px auto;max-width:1200px;padding:0 28px}
+    .gallery img{width:100%;height:260px;object-fit:cover;border-radius:10px}
+    footer{padding:28px;color:var(--muted);text-align:center}
+    .disclaimer{background:#2b2b2b;color:#ffdddd;padding:8px;border-radius:6px;font-weight:600}
+    .instagram{background:linear-gradient(180deg,#0f1416,#0b0b0b);padding:18px;border-radius:12px}
+    pre{white-space:pre-wrap;color:#ddd;background:transparent;border-left:3px solid rgba(255,255,255,0.03);padding-left:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">HONDA <span style="opacity:.4">FAN CONCEPT</span></div>
+    <div style="flex:1"></div>
+    <nav style="display:flex;gap:12px;align-items:center">
+      <a style="color:var(--muted);text-decoration:none;font-size:14px">Models</a>
+      <a style="color:var(--muted);text-decoration:none;font-size:14px">Parts</a>
+      <a style="color:var(--muted);text-decoration:none;font-size:14px">Find a Dealer</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="left">
+        <img src="/mnt/data/1E7A6194.jpg" alt="Honda S200R Type R — passenger carbon Recaro seat, red piping">
+      </div>
+      <aside class="right">
+        <div>
+          <h1>Honda S200R Type R <span style="font-size:14px;color:var(--muted);font-weight:600">(FAN CONCEPT)</span></h1>
+          <p class="subtitle">A high-revving, driver-focused roadster built from the S2000 spirit with a Type R performance halo — carbon fiber shell, motorsport seats, and a 6-speed manual. This page is a fan-made concept using photos supplied by the owner.</p>
+        </div>
+
+        <div class="specs">
+          <dl>
+            <dt>Powertrain</dt>
+            <dd>2.0L DOHC Turbo VTEC (concept) — 320 HP @ 7000 rpm, 295 lb·ft torque</dd>
+
+            <dt>Transmission</dt>
+            <dd>6-speed manual, short throw, mechanical limited-slip differential</dd>
+
+            <dt>Chassis</dt>
+            <dd>S2000 derived aluminum chassis with reinforced subframe; tuned double-wishbone suspension</dd>
+
+            <dt>Brakes</dt>
+            <dd>4-piston Brembo calipers, 330mm ventilated rotors</dd>
+
+            <dt>Seats</dt>
+            <dd>RECARO carbon-fiber racing seats with Alcantara pads (see photos)</dd>
+
+            <dt>Wheels</dt>
+            <dd>Forged 19" lightweight alloys, Michelin Pilot Sport 4S</dd>
+
+            <dt>0–60 mph</dt>
+            <dd>~4.9 seconds (concept estimate)</dd>
+
+            <dt>Weight</dt>
+            <dd>~2,600 lbs (lightweight carbon shell package)</dd>
+
+            <dt>Concept MSRP</dt>
+            <dd class="price">$48,900 USD <span style="font-size:12px;color:var(--muted);font-weight:600">(estimated)</span></dd>
+          </dl>
+        </div>
+
+        <div class="cta">
+          <button class="btn primary">Inquire About Availability</button>
+          <button class="btn ghost">Download Spec Sheet (PDF)</button>
+        </div>
+
+        <div style="margin-top:8px" class="disclaimer">THIS IS A FAN-MADE CONCEPT PAGE — NOT AN OFFICIAL HONDA WEBSITE OR OFFERING.</div>
+
+      </aside>
+    </div>
+
+    <section class="gallery" aria-label="Gallery">
+      <img src="/mnt/data/1E7A6621.jpg" alt="S200R passenger seat close-up with phone on console">
+      <img src="/mnt/data/1E7A6345.jpg" alt="S200R center console and Recaro seat — manual shifter">
+      <img src="/mnt/data/1E7A6194 (1).jpg" alt="S200R interior three-quarter">
+    </section>
+
+    <section style="max-width:1200px;margin:0 auto;padding:0 28px 28px 28px;">
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:22px">
+        <article style="background:var(--card);padding:18px;border-radius:10px">
+          <h2 style="margin-top:0">Design & Driver Focus</h2>
+          <p style="color:var(--muted)">The S200R Type R concept blends club-racer minimalism with daily usability. Carbon fiber shell buckets keep mass central and low; Alcantara pads and red piping echo classic Type R cues. The cockpit keeps everything oriented for the driver — short-throw shifter, analog tach, and a steering wheel wrapped in Alcantara.</p>
+
+          <h3>Technology & Safety (Concept)</h3>
+          <ul style="color:var(--muted);line-height:1.5">
+            <li>Lightweight carbon and aluminum structure</li>
+            <li>Track-tuned adaptive dampers with driver-selectable modes</li>
+            <li>Driver aids: traction control, ABS tuned for performance, optional Honda Sensing pack</li>
+            <li>Integrated roll hoops and 4-point harness-ready mounting points</li>
+          </ul>
+
+          <h3 style="margin-bottom:8px">Available Packages</h3>
+          <p style="color:var(--muted);margin-top:0">Type R Track Pack — carbon wing, ceramic brakes, track tires. Touring Pack — adjustable aero, GT wing removed, weather cover, stereo upgrade.</p>
+        </article>
+
+        <aside style="padding:18px;background:linear-gradient(180deg,#071014,#071214);border-radius:10px">
+          <h3 style="margin:0 0 8px 0">Quick Specs</h3>
+          <table style="width:100%;color:var(--muted);font-size:14px">
+            <tr><td>Seats</td><td style="text-align:right">2</td></tr>
+            <tr><td>Drive</td><td style="text-align:right">RWD</td></tr>
+            <tr><td>Fuel</td><td style="text-align:right">Premium</td></tr>
+            <tr><td>Colors</td><td style="text-align:right">Championship White / Nighthawk Black</td></tr>
+            <tr><td>Warranty</td><td style="text-align:right">3 yr / 36k mi (concept)</td></tr>
+          </table>
+
+          <div style="margin-top:14px;color:var(--muted)">
+            <strong>Contact</strong>
+            <p style="margin:6px 0 0 0">fan-concepts@honda-fanmail.example</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section style="max-width:1200px;margin:0 auto;padding:0 28px 48px 28px;">
+      <div class="instagram" style="display:flex;gap:18px;align-items:flex-start">
+        <div style="flex:1">
+          <h3 style="margin:0 0 8px 0">Instagram Post Copy (ready to use)</h3>
+          <pre>
+Honda S200R Type R — Fan Concept 🇯🇵
+
+Where the S2000 soul meets Type R intent. Lightweight carbon buckets, short-throw 6-speed, and a high-revving spirit — reimagined as a roadster Type R.
+
+Spec highlights (concept): 2.0L Turbo VTEC • 320 HP • 6-speed manual • Brembo brakes • RECARO carbon seats
+
+This page and listing are a fan-made concept using the owner’s photos — NOT an official Honda listing. 
+
+#S200R #TypeR #Honda #S2000 #Recaro #TrackDay #ManualCar
+          </pre>
+        </div>
+        <div style="width:320px">
+          <h4 style="margin:0 0 8px 0">Suggested Instagram Assets</h4>
+          <ul style="color:var(--muted)">
+            <li>Hero photo: /mnt/data/1E7A6194.jpg</li>
+            <li>Close interior: /mnt/data/1E7A6345.jpg</li>
+            <li>Console detail (phone): /mnt/data/1E7A6621.jpg</li>
+            <li>Exterior hero: /mnt/data/IMG_7789.PNG</li>
+          </ul>
+          <p style="color:#ffdddd;font-weight:700;margin-top:12px">Always disclose fan-made content in the caption to avoid confusion.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1200px;margin:0 auto;padding:0 28px">
+      <small>Fan Concept — This is not an official Honda page or sale listing. All product names, logos, and images are used for creative/fan purposes. The images used on this page were supplied by the owner and are displayed here with permission for concept mockup use.</small>
+    </div>
+  </footer>
+</body>
+</html>
